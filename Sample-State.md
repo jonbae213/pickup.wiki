@@ -1,5 +1,3 @@
-`{
-   entities: {
-      jon: bae
-   }
-}`
+```javascript
+
+```
