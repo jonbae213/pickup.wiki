@@ -51,7 +51,7 @@
                 image: "pen4.jpeg",
                 description: "an everyday carry pen that writes smoothly"
             }
-        }
+        },
         reviews: {
             1: {
               stars: 3,
