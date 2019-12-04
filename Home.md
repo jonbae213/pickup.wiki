@@ -6,4 +6,4 @@
 ## Pickup Design Details
 * [MVP List](https://github.com/jonbae213/pickup/wiki/MVP-List)
 * [Schema](https://github.com/jonbae213/pickup/wiki/Schema)
-* 
+* [Sample State](https://github.com/jonbae213/pickup/wiki/Sample-State)
