@@ -1,0 +1,9 @@
+# Welcome to the pickup wiki!
+### pickup is an app clone of drop, formerly known as massdrop. pickup contains features that allow users to interact with a profile and communities and purchase products within those communities.
+
+***
+
+## Pickup Design Details
+* 
+* 
+* 
