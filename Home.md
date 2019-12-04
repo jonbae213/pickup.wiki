@@ -4,6 +4,6 @@
 ***
 
 ## Pickup Design Details
-* 
+* [MVP List](https://github.com/jonbae213/pickup/wiki/MVP-List)
 * 
 * 
