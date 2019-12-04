@@ -18,5 +18,5 @@
   * users are able to write reviews about products
 7. Production README
 * Bonus
-  1. polls
-  2. comments
+  1. polls/questions
+  2. comments/discussion
