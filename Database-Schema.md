@@ -33,7 +33,7 @@
 | description | text          | not null        |
 
 ***
-# userhobbies
+# usercommunities
 
 ***
 | column name | data type | details |
