@@ -42,7 +42,7 @@
 |   id          | integer          |not null, primary key         |
 |     community_id        |   integer        |    not null, foreign key     |
 |       user_id      |    integer       |   not null, foreign key     |
-
+* add index to user_id and community_id and add uniqueness so a user can't subscribe to a community twice
 ***
 # userproducts
 
@@ -53,7 +53,7 @@
 |   id   | integer          |not null, primary key                   |
 |  product_id  |  integer         |  not null, foreign key                 |
 |         user_id | integer          | not null, foreign key                  |
-
+* add index to user_id and product_id and add uniqueness so a user can't save a product to profile twice
 ***
 # reviews
 
