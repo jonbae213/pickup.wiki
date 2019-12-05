@@ -1,7 +1,7 @@
-# HTML
+## HTML
 
 ***
 * GET
 
 ***
-# API Endpoints
+## API Endpoints
