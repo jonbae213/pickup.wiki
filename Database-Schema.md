@@ -30,6 +30,7 @@
 |        name     | string          | not null, indexed         |
 |   price  | integer | not null |
 |   image    | string          | not null        |
+| deadline | date | not null |
 | description | text          | not null        |
 
 ***
