@@ -14,9 +14,12 @@
 * POST /api/session - user sign in 
 * DELETE /api/session - user sign out
 ### products
+* GET /api/products/:product_id - returns a product with its details
 * GET /api/communities/:community_id/products - returns a collection of a communities products
 * GET /api/users/:user_id/userproducts - returns a collection of a user's saved products
-* POST /api/products - creates product
-
-
-* GET /api/users/:user_id
+* POST /api/users/:user_id/userproducts/:product_id - saves a product to a user's profile
+* DELETE /api/users/:user_id/userproducts/:product_id - unsaves a product to a user's profile
+### reviews
+* GET /api/products/:product_id/reviews - returns the reviews for a product
+* POST /api/products/:product_id/reviews - creates a review for a product
+* DELETE /api/products/:product_id/reviews - deletes a review for a product
