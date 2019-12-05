@@ -8,3 +8,4 @@
 * [Schema](https://github.com/jonbae213/pickup/wiki/Schema)
 * [Sample State](https://github.com/jonbae213/pickup/wiki/Sample-State)
 * [Frontend Routes](https://github.com/jonbae213/pickup/wiki/Frontend-Routes)
+* [Backend Routes](https://github.com/jonbae213/pickup/wiki/Backend-Routes)
