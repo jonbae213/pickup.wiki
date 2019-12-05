@@ -7,7 +7,6 @@
    * users are able to post about-me's
    * displays a user's communities
    * displays a user's saved products
-   * displays a user's previous transactions
 4. Communities
    * represent hobbies that users and products can belong to
 5. Products
@@ -18,5 +17,5 @@
    * users are able to write reviews about products
 7. Production README
 * Bonus
-   1. polls/questions
-   2. comments/discussion
+   1. polls
+   2. purchasing products
