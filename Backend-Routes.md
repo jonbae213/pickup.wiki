@@ -13,6 +13,8 @@
 ### session
 * POST /api/session - user sign in 
 * DELETE /api/session - user sign out
+### communities
+* GET /api/users/:user_id/communities - returns a user's communities
 ### products
 * GET /api/products/:product_id - returns a product with its details
 * GET /api/communities/:community_id/products - returns a collection of a communities products
