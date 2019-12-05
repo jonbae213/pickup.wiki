@@ -5,23 +5,23 @@
       * MainContent
       * Footer
 ### Rendered within MainContent
-* /
+* `/`
    * Application Information Page
-* /login
+* `/login`
    * SessionForm
-* /signup
+* `/signup`
    * SessionForm
-* /home
+* `/home`
    * Home
-* /users/:user_id
+* `/users/:user_id`
    * Profile
       * AboutMe
       * Communities
       * Reviews
       * Products
-* /shop
+* `/shop`
    * Products
-* /products/:product_id
+* `/products/:product_id`
    * ProductDetails
       * Reviews
       * ReviewForm
