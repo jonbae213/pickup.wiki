@@ -5,20 +5,20 @@
             1: {
                 id: 1,
                 fullname: "jonathan bae",
-                communities: [1, 3, 4],
-                products: [5, 7, 8]
+                hobbies: [1, 3, 4],
+                things: [5, 7, 8]
             },
             2: {
                 id: 2,
                 fullname: "james bond",
-                communities: [4, 5, 6],
-                products: [1, 3, 4]
+                hobbies: [4, 5, 6],
+                things: [1, 3, 4]
             }
             3: {
                 id: 2,
                 fullname: "harry potter",
-                communities: [2, 4, 5],
-                products: [12, 13, 14]
+                hobbies: [2, 4, 5],
+                things: [12, 13, 14]
             }
         },
         communities: {
