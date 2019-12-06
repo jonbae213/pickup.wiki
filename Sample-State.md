@@ -21,7 +21,7 @@
                 things: [12, 13, 14]
             }
         },
-        communities: {
+        hobbies: {
             1: {
                 name: "Watches"
             },
@@ -32,7 +32,7 @@
               name: "Technology"
             }
         },
-        products: {
+        things: {
             1: {
                 name: "Rolex Daytona Yellow Gold",
                 price: 12,
