@@ -13,15 +13,15 @@
    * SessionForm
 * `/home`
    * Home
-* `/users/:user_id`
+* `/users/:username`
    * Profile
       * AboutMe
-      * Communities
+      * Hobbies
       * Reviews
-      * Products
+      * Things
 * `/shop`
-   * Products
-* `/products/:product_id`
+   * Things
+* `/things/:product_id`
    * ProductDetails
       * Reviews
       * ReviewForm
