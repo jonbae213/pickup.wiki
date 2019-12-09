@@ -8,7 +8,7 @@
 | email           | string    | not null, indexed |
 | session_token   | string    | not null, indexed |
 | password_digest | string    | not null          |
-| aboutme        | text      | not required      |
+| aboutme        | text      | not required, default to ""      |
 
 ***
 # hobbies
