@@ -4,11 +4,11 @@
 | column name     | data type | details           |
 |-----------------|-----------|-------------------|
 | id        | integer    | not null, primary key          |
-| fullname        | string    | not null          |
+| full_name        | string    | not null          |
 | email           | string    | not null, indexed |
 | session_token   | string    | not null, indexed |
 | password_digest | string    | not null          |
-| about_me        | text      | not required      |
+| aboutme        | text      | not required      |
 
 ***
 # hobbies
