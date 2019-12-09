@@ -4,21 +4,24 @@
         users: {
             1: {
                 id: 1,
-                fullname: "jonathan bae",
+                full_name: "jonathan bae",
                 hobby_ids: [1, 3, 4],
-                thing_ids: [5, 7, 8]
+                thing_ids: [5, 7, 8],
+                aboutme: "I am a photographer"
             },
             2: {
                 id: 2,
-                fullname: "james bond",
+                full_name: "james bond",
                 hobby_ids: [4, 5, 6],
-                thing_ids: [1, 3, 4]
+                thing_ids: [1, 3, 4],
+                aboutme: "I am a web developer"
             }
             3: {
                 id: 2,
-                fullname: "harry potter",
+                full_name: "harry potter",
                 hobby_ids: [2, 4, 5],
-                thing_ids: [12, 13, 14]
+                thing_ids: [12, 13, 14],
+                aboutme: ""
             }
         },
         hobbies: {
