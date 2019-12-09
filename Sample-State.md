@@ -5,20 +5,20 @@
             1: {
                 id: 1,
                 fullname: "jonathan bae",
-                hobbies: [1, 3, 4],
-                things: [5, 7, 8]
+                hobby_ids: [1, 3, 4],
+                thing_ids: [5, 7, 8]
             },
             2: {
                 id: 2,
                 fullname: "james bond",
-                hobbies: [4, 5, 6],
-                things: [1, 3, 4]
+                hobby_ids: [4, 5, 6],
+                thing_ids: [1, 3, 4]
             }
             3: {
                 id: 2,
                 fullname: "harry potter",
-                hobbies: [2, 4, 5],
-                things: [12, 13, 14]
+                hobby_ids: [2, 4, 5],
+                thing_ids: [12, 13, 14]
             }
         },
         hobbies: {
@@ -44,38 +44,47 @@
                 name: "Rolex Daytona Yellow Gold",
                 price: 12,
                 image: "watch12.jpeg",
-                description: "a cheap watch for everyday wear"
+                description: "a cheap watch for everyday wear",
+                review_ids: [5, 6]
             },
             2: {
                 id: 2,
                 name: "Pickup ESC Keyboard",
                 price: 1000,
                 image: "keyboard32.jpeg",
-                description: "hotswappable switches make sure you never need to buy a keyboard again"
+                description: "hotswappable switches make sure you never need to buy a keyboard again",
+                review_ids: [2, 3]
             },
             3: {
                 id: 3,
                 name: "Rotring600",
                 price: 35,
                 image: "pen4.jpeg",
-                description: "an everyday carry pen that writes smoothly"
+                description: "an everyday carry pen that writes smoothly",
+                review_ids: [1]
             }
         },
         reviews: {
             1: {
                 id: 1,
                 stars: 3,
-                body: "uncomfortable on wrist and the clasp was broken upon delivery"
+                body: "uncomfortable on wrist and the clasp was broken upon delivery",
+                thing_id: 3,
+                user_id: 14
             },
             2: {
                 id: 2,
                 stars: 5,
-                body: "best keyboard I have ever used"
+                body: "best keyboard I have ever used",
+                thing_id: 2,
+                user_id: 43
             },
             3: {
                 id: 3,
                 stars: 4,
-                body: "the pen came with horrible ink but after switching to a quinnflow, the pen was comfortable and wrote smoothly"
+                body: "the pen came with horrible ink but after switching to a quinnflow, the pen was comfortable and wrote smoothly",
+                thing_id: 2,
+                user_id: 44
             }
         }
     }
