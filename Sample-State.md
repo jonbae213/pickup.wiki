@@ -23,32 +23,38 @@
         },
         hobbies: {
             1: {
+                id: 1,
                 name: "Watches",
                 description: "a community for people who enjoy the design aspects, accuracy, history and novelty of timepieces."
             },
             2: {
+                id: 2,
                 name: "Writing",
                 description: "a community for people who enjoy writing as a hobby. our community includes things like pens, journals, etcetera" 
             },
             3: {
+                id: 3,
                 name: "Technology",
                 description: "community based around the modern advancements in technology"
             }
         },
         things: {
             1: {
+                id: 1,
                 name: "Rolex Daytona Yellow Gold",
                 price: 12,
                 image: "watch12.jpeg",
                 description: "a cheap watch for everyday wear"
             },
             2: {
+                id: 2,
                 name: "Pickup ESC Keyboard",
                 price: 1000,
                 image: "keyboard32.jpeg",
                 description: "hotswappable switches make sure you never need to buy a keyboard again"
             },
             3: {
+                id: 3,
                 name: "Rotring600",
                 price: 35,
                 image: "pen4.jpeg",
@@ -57,14 +63,17 @@
         },
         reviews: {
             1: {
-              stars: 3,
-              body: "uncomfortable on wrist and the clasp was broken upon delivery"
+                id: 1,
+                stars: 3,
+                body: "uncomfortable on wrist and the clasp was broken upon delivery"
             },
             2: {
+                id: 2,
                 stars: 5,
                 body: "best keyboard I have ever used"
             },
             3: {
+                id: 3,
                 stars: 4,
                 body: "the pen came with horrible ink but after switching to a quinnflow, the pen was comfortable and wrote smoothly"
             }
