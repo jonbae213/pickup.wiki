@@ -43,7 +43,6 @@
                 id: 1,
                 name: "Rolex Daytona Yellow Gold",
                 price: 12,
-                image: "watch12.jpeg",
                 description: "a cheap watch for everyday wear",
                 review_ids: [5, 6]
             },
@@ -51,7 +50,6 @@
                 id: 2,
                 name: "Pickup ESC Keyboard",
                 price: 1000,
-                image: "keyboard32.jpeg",
                 description: "hotswappable switches make sure you never need to buy a keyboard again",
                 review_ids: [2, 3]
             },
@@ -59,7 +57,6 @@
                 id: 3,
                 name: "Rotring600",
                 price: 35,
-                image: "pen4.jpeg",
                 description: "an everyday carry pen that writes smoothly",
                 review_ids: [1]
             }
