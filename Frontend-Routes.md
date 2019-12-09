@@ -19,8 +19,9 @@
       * Hobbies
       * Reviews
       * Things
-* `/shop`
+* `/browse`
    * Things
+   * Sidebar
 * `/things/:product_id`
    * ProductDetails
       * Reviews
