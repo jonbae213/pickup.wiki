@@ -18,6 +18,7 @@
 |-------------|-----------|---------|
 |        id     | integer          | not null, primary key        |
 | name | string | not null, indexed|
+| description | text | not null |
 
 ***
 # things
