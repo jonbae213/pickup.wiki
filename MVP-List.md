@@ -5,17 +5,17 @@
    * guest users are able to engage in only some features of the app
 3. Profile
    * users are able to post about-me's
-   * displays a user's communities
-   * displays a user's saved products
-4. Communities
-   * represent hobbies that users and products can belong to
-5. Products
-   * are listed under a community
-   * have descriptions and deadlines for purchasing
+   * displays a user's hobbies
+   * displays a user's saved things
+4. Hobbies
+   * represent hobbies that users and things can belong to
+5. Things
+   * are listed under a hobby
+   * have descriptions 
    * have reviews written by users
 6. Reviews 
-   * users are able to write reviews about products
+   * users are able to write reviews about things
 7. Production README
 * Bonus
-   1. polls
+   1. polls/questions/studio
    2. purchasing products
