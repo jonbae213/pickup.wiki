@@ -27,12 +27,12 @@
                 description: "a community for people who enjoy the design aspects, accuracy, history and novelty of timepieces."
             },
             2: {
-              name: "Writing",
-              description: "a community for people who enjoy writing as a hobby. our community includes things like pens, journals, etcetera" 
+                name: "Writing",
+                description: "a community for people who enjoy writing as a hobby. our community includes things like pens, journals, etcetera" 
             },
             3: {
-              name: "Technology",
-              description: "community based around the modern advancements in technology"
+                name: "Technology",
+                description: "community based around the modern advancements in technology"
             }
         },
         things: {
