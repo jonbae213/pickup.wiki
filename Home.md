@@ -5,7 +5,7 @@
 
 ## Pickup Design Details
 * [MVP List](https://github.com/jonbae213/pickup/wiki/MVP-List)
-* [Schema](https://github.com/jonbae213/pickup/wiki/Schema)
+* [Database Schema](https://github.com/jonbae213/pickup/wiki/Database-Schema)
 * [Sample State](https://github.com/jonbae213/pickup/wiki/Sample-State)
 * [Frontend Routes](https://github.com/jonbae213/pickup/wiki/Frontend-Routes)
 * [Backend Routes](https://github.com/jonbae213/pickup/wiki/Backend-Routes)
