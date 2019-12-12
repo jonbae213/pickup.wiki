@@ -8,7 +8,7 @@
    * displays a user's hobbies
    * displays a user's saved things
 4. Hobbies
-   * represent hobbies that users and things can belong to
+   * represent hobbies that users can save to their profile and things will belong to
 5. Things
    * are listed under a hobby
    * have descriptions 
