@@ -10,17 +10,16 @@
 ### users
 * `GET` `/api/users/:user_id` - displays a user's profile with options to navigate to difference sections of the app
 * `POST` `/api/users` - user signs up
+* `PATCH` `/api/users/:user_id` - user can update their profile
 ### session
 * `POST` `/api/session` - user sign in 
 * `DELETE` `/api/session` - user sign out
 ### hobbies
 * `GET` `/api/hobbies` - returns all hobbies
-* `GET` `/api/users/:user_id/hobbies` - returns a user's hobbies
+* `POST` /api/users/:user_id/userhobbies/:hobby_id - saves a hobby to a user's profile
+* `DELETE` `/api/users/:user_id/userhobbies/:hobby_id` - unsaves a hobby to a user's profile
 ### things
-* `GET` `/api/things` - returns all things when a hobby is not selected
-* `GET` `/api/things/:thing_id` - returns a things with its details
-* `GET` `/api/hobbies/:hobby_id/things` - returns a collection of a hobbies things
-* `GET` `/api/users/:user_id/userthings` - returns a collection of a user's saved things
+* `GET` `/api/things` - returns all things to store into the state
 * `POST` /api/users/:user_id/userthings/:thing_id - saves a thing to a user's profile
 * `DELETE` `/api/users/:user_id/userthings/:thing_id` - unsaves a thing to a user's profile
 ### reviews
