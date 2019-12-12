@@ -30,7 +30,7 @@
 | hobby_id  |  integer  | not null, foreign key        |
 |        name     | string          | not null, indexed         |
 |   price  | integer | not null |
-| deadline | date | not null |
+| deadline | string | not required |
 | description | text          | not null        |
 
 ***
