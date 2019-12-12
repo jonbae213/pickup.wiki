@@ -7,38 +7,28 @@
                 full_name: "jonathan bae",
                 hobby_ids: [1, 3, 4],
                 thing_ids: [5, 7, 8],
-                aboutme: "I am a photographer"
+                aboutme: "I am a photographer",
+                review_ids: [13,24,35]
             },
-            2: {
-                id: 2,
-                full_name: "james bond",
-                hobby_ids: [4, 5, 6],
-                thing_ids: [1, 3, 4],
-                aboutme: "I am a web developer"
-            }
-            3: {
-                id: 2,
-                full_name: "harry potter",
-                hobby_ids: [2, 4, 5],
-                thing_ids: [12, 13, 14],
-                aboutme: ""
-            }
         },
         hobbies: {
             1: {
                 id: 1,
                 name: "Watches",
-                description: "a community for people who enjoy the design aspects, accuracy, history and novelty of timepieces."
+                description: "a community for people who enjoy the design aspects, accuracy, history and novelty of timepieces.",
+                thing_ids: [1]
             },
             2: {
                 id: 2,
                 name: "Writing",
-                description: "a community for people who enjoy writing as a hobby. our community includes things like pens, journals, etcetera" 
+                description: "a community for people who enjoy writing as a hobby. our community includes things like pens, journals, etcetera",
+                thing_ids: [3] 
             },
             3: {
                 id: 3,
                 name: "Technology",
-                description: "community based around the modern advancements in technology"
+                description: "community based around the modern advancements in technology",
+                thing_ids: [2]
             }
         },
         things: {
