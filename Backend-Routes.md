@@ -16,11 +16,11 @@
 * `DELETE` `/api/session` - user sign out
 ### hobbies
 * `GET` `/api/hobbies` - returns all hobbies
-* `POST` /api/users/:user_id/userhobbies/:hobby_id - saves a hobby to a user's profile
+* `POST` `/api/users/:user_id/userhobbies/:hobby_id` - saves a hobby to a user's profile
 * `DELETE` `/api/users/:user_id/userhobbies/:hobby_id` - unsaves a hobby to a user's profile
 ### things
 * `GET` `/api/things` - returns all things to store into the state
-* `POST` /api/users/:user_id/userthings/:thing_id - saves a thing to a user's profile
+* `POST` `/api/users/:user_id/userthings/:thing_id` - saves a thing to a user's profile
 * `DELETE` `/api/users/:user_id/userthings/:thing_id` - unsaves a thing to a user's profile
 ### reviews
 * `GET` `/api/things/:thing_id/reviews` - returns the reviews for a product
